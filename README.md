@@ -1,5 +1,5 @@
 👋 Hi, I’m (@Lakhanpal-07)...
-🔧 Cloud & DevOps Engineer | DevSecOps | GitOps Advocate | Azure DO
+🔧 Cloud & DevOps Engineer | DevSecOps | GitOps Advocate | Azure DO....
 
 🌐 **Current Focus Areas**  
 - Building secure **Azure Landing Zones** with Infrastructure as Code (Terraform declartive-automation )  
@@ -9,7 +9,7 @@
 - Embedding **SAST/DAST** security scans into pipelines with tools like SonarQube, OWASP ZAP, and Checkmarx  
 - Leveraging **container security** with Trivy, Aqua Security, and Falco runtime monitoring  
 - Automating compliance checks with **OPA ..(Open Policy Agent)** and **Kyverno**  .
-- Integrating **secret management** via HashiCorp Vault and Azure Key Vault  
+- Integrating **secret management** via HashiCorp Vault and Azure Key Vault ... 
 - Observability with **Prometheus, Grafana, Loki, and ELK stack***
 
 💡 **What I’m Exploring Next**  ,,,
