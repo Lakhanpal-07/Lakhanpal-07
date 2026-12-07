@@ -1,8 +1,8 @@
 👋 Hi, I’m (@Lakhanpal-07)...
-🔧 Cloud & DevOps Engineer | DevSecOps | GitOps Advocate | Azure DO......
+🔧 Cloud & DevOps Engineer | DevSecOps | GitOps Advocate | Azure ADO
 
 🌐 **Current Focus Areas**  
-- Building secure **Azure Landing Zones** with Infrastructure as Code (Terraform declartive-automation )  
+- Building secure **Azure Landing Zones** with Infrastructure as Code (Terraform declartive-automation )
 - Implementing **GitOps workflows** using ArgoCD & FluxCD for declarative deployments  
 - Managing CI/CD pipelines with **GitHub Actions** and **Azure DevOps**  
 - Optimizing **NGINX servers** for high‑availability and secure reverse proxy setups  
