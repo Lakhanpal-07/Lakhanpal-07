@@ -18,7 +18,7 @@
 - Expanding GitOps practices into **multi‑cluster Kubernetes** deployments  
 - Continuous resilience testing with **Chaos Engineering** tools like LitmusChaos  
 
-💬 **Let’s Collaborate On**  .......
+💬 **Let’s Collaborate On**  
 - Secure CI/CD pipelines with integrated DevSecOps tooling  
 - GitOps‑driven cloud automation  
 - Scalable microservices with Kubernetes and service mesh (Istio/Linkerd).  
