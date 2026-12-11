@@ -11,6 +11,7 @@
 - Automating compliance checks with **OPA ..(Open Policy Agent)** and **Kyverno**  .
 - Integrating **secret management** via HashiCorp Vault and Azure Key Vault ... 
 - Observability with **Prometheus, Grafana, Loki, and ELK stack***
+- Docker , docker files , docker multistage files...
 
 💡 **What I’m Exploring Next** 
 - Advanced **DevSecOps automation** with policy‑as‑code and security gates  
