@@ -11,7 +11,7 @@
 - Automating compliance checks with **OPA ..(Open Policy Agent)** and **Kyverno**  .
 - Integrating **secret management** via HashiCorp Vault and Azure Key Vault ... 
 - Observability with **Prometheus, Grafana, Loki, and ELK stack***
-- Docker , docker files , docker multistage files...
+- Docker , docker files , docker multistage docker files...
 
 💡 **What I’m Exploring Next** 
 - Advanced **DevSecOps automation** with policy‑as‑code and security gates  
@@ -25,6 +25,6 @@
 - Scalable microservices with Kubernetes and service mesh (Istio/Linkerd).  
 - Cloud security posture management (CSPM) and compliance automation  
 
-📫 Reach me on Telegram for collaborations.  
+📫 Reach me on LinkedIn for collaborations. 
 ⚡ Fun fact: I started with map planning & QGIS, now I map out secure cloud infrastructures!  
 
