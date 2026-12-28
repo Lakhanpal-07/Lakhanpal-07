@@ -25,6 +25,6 @@
 - Scalable microservices with Kubernetes and service mesh (Istio/Linkerd).  
 - Cloud security posture management (CSPM) and compliance automation  
 
-📫 Reach me on LinkedIn for collaborations. 
+📫 Reach me on LinkedIn for collaborations..
 ⚡ Fun fact: I started with map planning & QGIS, now I map out secure cloud infrastructures!  
 
